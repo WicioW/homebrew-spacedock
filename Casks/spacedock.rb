@@ -1,6 +1,6 @@
 cask "spacedock" do
-  version "0.4.3"
-  sha256 "17559579a66d5241723c6657e73101d7ce4657bcf5c6b5e2218d2a2d57e83cb8"
+  version "0.4.4"
+  sha256 "6677d8617b7155e7ddba0487384cb773727f43f0fe0429b6ffd3c5a539da7602"
 
   url "https://github.com/WicioW/SpaceDock/releases/download/v#{version}/SpaceDock-#{version}.dmg"
   name "SpaceDock"
@@ -25,9 +25,4 @@ cask "spacedock" do
     "~/Library/Logs/SpaceDock.log",
     "~/Library/Preferences/io.github.wiciow.spacedock.plist",
   ]
-
-  caveats <<~EOS
-    SpaceDock is not notarized by Apple. On first launch macOS says it can't verify the app:
-    click Done, then System Settings → Privacy & Security → Open Anyway.
-  EOS
 end
