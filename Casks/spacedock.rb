@@ -1,6 +1,6 @@
 cask "spacedock" do
-  version "0.4.4"
-  sha256 "6677d8617b7155e7ddba0487384cb773727f43f0fe0429b6ffd3c5a539da7602"
+  version "0.4.5"
+  sha256 "5ea377e047552b19d968622dbb7c2de53f29910b0c21c01303e666aa343c9f5d"
 
   url "https://github.com/WicioW/SpaceDock/releases/download/v#{version}/SpaceDock-#{version}.dmg"
   name "SpaceDock"
